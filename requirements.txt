@@ -1,0 +1,5 @@
+pyspark>=3.4.0,<3.6.0
+kafka-python>=2.0.2
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pandas>=2.2.0
